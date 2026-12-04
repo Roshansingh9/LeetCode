@@ -1324,4 +1324,8 @@ This repository contains a collection of LeetCode solutions I have worked on, ca
 |  |
 | ------- |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/Roshansingh9/LeetCode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Roshansingh9/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
